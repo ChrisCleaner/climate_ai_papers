@@ -1,6 +1,6 @@
 # 🌍 Climate-AI Research Digest
 
-**Generated:** 2026-12-21
+**Generated:** 2026-12-22
 **Papers reviewed:** 0
 
 ---
